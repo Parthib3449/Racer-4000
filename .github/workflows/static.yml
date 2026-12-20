@@ -12,4 +12,4 @@ jobs:
       - name: Run script on HTML file
         run: |
           echo "Reading file..."
-          cat C:\Users\Parthib Biswas\Downloads\apex_gt3_3d_threejs_poki.html
+          cat Racer-4000/apex_gt3_3d_threejs_poki.html
